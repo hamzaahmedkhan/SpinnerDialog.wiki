@@ -9,19 +9,19 @@ Android Spinner Dialog Library, Use for single or multi selection of choice
 
 ## Android UI
 
-<img src='demo/home.png' height=480 width=240 />
+<img src='https://github.com/hamzaahmedkhan/SpinnerDialog/blob/master/demo/home.png' height=480 width=240 />
 
 
-<img src='demo/list_0.png' height=480 width=240 />
+<img src='https://github.com/hamzaahmedkhan/SpinnerDialog/blob/master/demo/list_0.png' height=480 width=240 />
 
 
-<img src='demo/list_1.png' height=480 width=240 />
+<img src='https://github.com/hamzaahmedkhan/SpinnerDialog/blob/master/demo/list_1.png' height=480 width=240 />
 
 
-<img src='demo/list_2.png' height=480 width=240 />
+<img src='https://github.com/hamzaahmedkhan/SpinnerDialog/blob/master/demo/list_2.png' height=480 width=240 />
 
-
-<img src='demo/list_3.png' height=480 width=240 />
+`
+<img src='https://github.com/hamzaahmedkhan/SpinnerDialog/blob/master/demo/list_3.png' height=480 width=240 />
 
 
 ## Download
